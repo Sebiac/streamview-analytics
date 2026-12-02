@@ -19,10 +19,6 @@ streamview-analytics/
 │   └── StreamView_Analytics_Colab.ipynb
 ├── dashboard/
 │   └── dashboard_ejecutivo.html
-├── images/
-│   └── fig01..fig06 y capturas de las 4 pestañas
-├── src/
-│   └── make_figures.py
 ├── docs/
 │   ├── Informe_Ejecutivo_StreamView.pdf
 │   └── StreamView_Presentacion_Ejecutiva.pdf
